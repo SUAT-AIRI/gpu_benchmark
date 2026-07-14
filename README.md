@@ -334,7 +334,3 @@ gpu_benchmark/
 ├── requirements.txt                     # 基础 Python 依赖
 └── README.md
 ```
-
-## License
-
-当前仓库尚未提供开源许可证。公开发布前建议添加 `LICENSE` 文件；在许可证明确之前，默认不代表授予复制、修改或分发权限。
