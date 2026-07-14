@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+# CUDA 13.0 PyTorch wheel. If your target server uses a different CUDA wheel
+# channel, change only the index URL and this torch build tag together.
+torch==2.13.0+cu130
+
+transformers==5.13.1
+accelerate==1.14.0
+datasets==5.0.0
+peft==0.19.1
+huggingface_hub==1.23.0
+modelscope>=1.18,<2
+sentencepiece==0.2.1
+protobuf>=4.25,<5
+psutil>=5.9,<6
